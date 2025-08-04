@@ -1,0 +1,61 @@
+    .carousel-item img {
+      height: 400px;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .carousel {
+      max-width: 800px;
+      margin: 40px auto;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .carousel-caption {
+      background: rgba(0, 0, 0, 0.5);
+      border-radius: 10px;
+      padding: 10px;
+    }
+    .two-column-section {
+      padding: 50px 20px;
+      background-color: #82e0ec;
+    }
+    .two-column-section img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+      .contact-section {
+      padding: 60px 20px;
+      background-color: #f9f9f9;
+    }
+
+    .contact-form {
+      max-width: 700px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    .cursor-circle {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 25px;
+  height: 25px;
+  background-color: rgba(0, 123, 255, 0.4); /* light blue semi-transparent */
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  transition: top 0.05s ease, left 0.05s ease;
+}
+.cursor-circle {
+  display: none;
+  /* ...rest of styles... */
+}
